@@ -61,12 +61,14 @@ button:hover {
   background-color: #6c8cff;
 }
 
-button.destroy {
+button.destroy,
+[data-destroy] {
   min-width: 120px;
   background-color: #ff4e4e;
 }
 
-button.destroy:hover {
+button.destroy:hover,
+[data-destroy]:hover {
   background-color: #ff7070;
 }
 
@@ -197,8 +199,10 @@ h1 {
 
 .widget {
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
+  gap: 16px;
 
   width: 345px;
   min-height: 280px;
@@ -209,7 +213,7 @@ h1 {
 }
 
 .widget p {
-  margin: 0 0 16px;
+  margin: 0;
 
   font-size: 16px;
   line-height: 24px;
